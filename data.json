@@ -4,115 +4,115 @@
       "_id": "usr_1",
       "name": "Dr. Sarah Mitchell",
       "email": "admin@campusgrid.edu",
-      "password": "$2a$10$OFPwmzzD1tVjPE3ry8fszuzYLkHk79OrLn2bpuw6APZpcjn2Vclq6",
+      "password": "$2a$10$ByYcwjugH3Foqp3SA1ERMOI8lz5gGxDpBlxRePvIds1fizobF.Xzm",
       "role": "admin",
       "department": "Software Engineering",
       "employeeId": "ADM-001",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_2",
       "name": "Dr. Asim Naseer",
       "email": "asim.naseer@campusgrid.edu",
-      "password": "$2a$10$lRwfXpPXCr3PShV/J6qbF.JppYDATbJgMZiLw.S9ciGlpXFSvUa.i",
+      "password": "$2a$10$a3hYkT2N7RsZwiM/EfcSgeyQLMHVgSPNRYjQDuV0ovmbm9zYVoHuC",
       "role": "teacher",
       "department": "Software Engineering",
       "employeeId": "TCH-101",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_3",
       "name": "Prof. Ayesha Khan",
       "email": "ayesha.khan@campusgrid.edu",
-      "password": "$2a$10$lRwfXpPXCr3PShV/J6qbF.JppYDATbJgMZiLw.S9ciGlpXFSvUa.i",
+      "password": "$2a$10$a3hYkT2N7RsZwiM/EfcSgeyQLMHVgSPNRYjQDuV0ovmbm9zYVoHuC",
       "role": "teacher",
       "department": "Software Engineering",
       "employeeId": "TCH-102",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_4",
       "name": "Mr. Bilal Ahmed",
       "email": "bilal.ahmed@campusgrid.edu",
-      "password": "$2a$10$lRwfXpPXCr3PShV/J6qbF.JppYDATbJgMZiLw.S9ciGlpXFSvUa.i",
+      "password": "$2a$10$a3hYkT2N7RsZwiM/EfcSgeyQLMHVgSPNRYjQDuV0ovmbm9zYVoHuC",
       "role": "teacher",
       "department": "Computer Science",
       "employeeId": "TCH-103",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_5",
       "name": "Ms. Sana Tariq",
       "email": "sana.tariq@campusgrid.edu",
-      "password": "$2a$10$lRwfXpPXCr3PShV/J6qbF.JppYDATbJgMZiLw.S9ciGlpXFSvUa.i",
+      "password": "$2a$10$a3hYkT2N7RsZwiM/EfcSgeyQLMHVgSPNRYjQDuV0ovmbm9zYVoHuC",
       "role": "teacher",
       "department": "Computer Science",
       "employeeId": "TCH-104",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_6",
       "name": "Dr. Usman Raza",
       "email": "usman.raza@campusgrid.edu",
-      "password": "$2a$10$lRwfXpPXCr3PShV/J6qbF.JppYDATbJgMZiLw.S9ciGlpXFSvUa.i",
+      "password": "$2a$10$a3hYkT2N7RsZwiM/EfcSgeyQLMHVgSPNRYjQDuV0ovmbm9zYVoHuC",
       "role": "teacher",
       "department": "Software Engineering",
       "employeeId": "TCH-105",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_7",
       "name": "Ali Hassan",
       "email": "ali.hassan@student.campusgrid.edu",
-      "password": "$2a$10$ZE75R2VEU4HtnZkjIN25g.iqU52xifPvJqwinuWGWinplFo0MVAHK",
+      "password": "$2a$10$j2/w5BUuAUCpSEF4bfTVW.jCG.1ZKPBEWZpFkKjDFDrjV.pEDEKlG",
       "role": "student",
       "rollNo": "SE-2025-01",
       "department": "Software Engineering",
       "section": "BSSE Regular 1 · Fall 2025 · Sem#3",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_8",
       "name": "Zainab Fatima",
       "email": "zainab.fatima@student.campusgrid.edu",
-      "password": "$2a$10$ZE75R2VEU4HtnZkjIN25g.iqU52xifPvJqwinuWGWinplFo0MVAHK",
+      "password": "$2a$10$j2/w5BUuAUCpSEF4bfTVW.jCG.1ZKPBEWZpFkKjDFDrjV.pEDEKlG",
       "role": "student",
       "rollNo": "SE-2025-02",
       "department": "Software Engineering",
       "section": "BSSE Regular 1 · Fall 2025 · Sem#3",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_9",
       "name": "Hamza Malik",
       "email": "hamza.malik@student.campusgrid.edu",
-      "password": "$2a$10$ZE75R2VEU4HtnZkjIN25g.iqU52xifPvJqwinuWGWinplFo0MVAHK",
+      "password": "$2a$10$j2/w5BUuAUCpSEF4bfTVW.jCG.1ZKPBEWZpFkKjDFDrjV.pEDEKlG",
       "role": "student",
       "rollNo": "SE-2025-14",
       "department": "Software Engineering",
       "section": "BSSE Regular 2 · Fall 2025 · Sem#3",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "usr_10",
       "name": "Hira Siddiqui",
       "email": "hira.siddiqui@student.campusgrid.edu",
-      "password": "$2a$10$ZE75R2VEU4HtnZkjIN25g.iqU52xifPvJqwinuWGWinplFo0MVAHK",
+      "password": "$2a$10$j2/w5BUuAUCpSEF4bfTVW.jCG.1ZKPBEWZpFkKjDFDrjV.pEDEKlG",
       "role": "student",
       "rollNo": "CS-2024-08",
       "department": "Computer Science",
       "section": "BSCS-SE Regular 1 · Fall 2025 · Sem#5",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     }
   ],
   "courses": [
@@ -128,8 +128,8 @@
         "Lecture Hall",
         "Seminar"
       ],
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "crs_2",
@@ -142,8 +142,8 @@
       "roomTypes": [
         "Lecture Hall"
       ],
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "crs_3",
@@ -157,8 +157,8 @@
         "Lecture Hall",
         "Lab"
       ],
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "crs_4",
@@ -171,8 +171,8 @@
       "roomTypes": [
         "Lab"
       ],
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "crs_5",
@@ -186,8 +186,8 @@
         "Lab",
         "Lecture Hall"
       ],
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "crs_6",
@@ -201,8 +201,8 @@
         "Seminar",
         "Lecture Hall"
       ],
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     }
   ],
   "rooms": [
@@ -216,8 +216,8 @@
       "floor": 1,
       "projector": true,
       "computers": false,
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "rm_2",
@@ -229,8 +229,8 @@
       "floor": 1,
       "projector": true,
       "computers": false,
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "rm_3",
@@ -242,8 +242,8 @@
       "floor": 2,
       "projector": true,
       "computers": false,
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "rm_4",
@@ -255,8 +255,8 @@
       "floor": 1,
       "projector": true,
       "computers": true,
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "rm_5",
@@ -268,8 +268,8 @@
       "floor": 2,
       "projector": true,
       "computers": true,
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "rm_6",
@@ -281,8 +281,8 @@
       "floor": 3,
       "projector": true,
       "computers": false,
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     }
   ],
   "timetableEntries": [
@@ -300,8 +300,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_2",
@@ -317,8 +317,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_3",
@@ -334,8 +334,8 @@
       "sessionType": "Practical",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_4",
@@ -351,8 +351,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_5",
@@ -368,8 +368,8 @@
       "sessionType": "Practical",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_6",
@@ -385,8 +385,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_7",
@@ -402,8 +402,8 @@
       "sessionType": "Practical",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_8",
@@ -419,8 +419,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_9",
@@ -436,8 +436,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_10",
@@ -453,8 +453,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_11",
@@ -470,8 +470,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_12",
@@ -487,8 +487,8 @@
       "sessionType": "Theory",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "tt_13",
@@ -504,8 +504,8 @@
       "sessionType": "Practical",
       "isPublished": true,
       "status": "scheduled",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     }
   ],
   "studentTimetables": [],
@@ -519,8 +519,8 @@
       "body": "Please bring your SRS template guidelines to Monday morning class in CR-101.",
       "channel": "app",
       "status": "delivered",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     },
     {
       "_id": "msg_2",
@@ -531,8 +531,8 @@
       "body": "Ensure Node.js 20+ is installed before Thursday lab session in SE-LAB-01.",
       "channel": "app",
       "status": "delivered",
-      "createdAt": "2026-11-27T05:53:26.984Z",
-      "updatedAt": "2026-11-27T05:53:26.984Z"
+      "createdAt": "2026-11-28T14:36:58.575Z",
+      "updatedAt": "2026-11-28T14:36:58.575Z"
     }
   ]
 }

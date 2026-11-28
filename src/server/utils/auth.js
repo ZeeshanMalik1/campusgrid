@@ -26,6 +26,11 @@ export async function authenticateRequest(req) {
 
   if (dbStatus.isMongoConnected) {
     user = await User.findById(decoded.id).select('-password').lean();
+    // Stable fallback: user _ids change on every re-seed, so resolve by the
+    // email embedded in the token before declaring the user gone.
+    if (!user && decoded.email) {
+      user = await User.findOne({ email: decoded.email }).select('-password').lean();
+    }
   }
 
   if (!user) {
