@@ -18,6 +18,9 @@ const NAV = [
     { to: '/conflicts', label: 'Clashes & arranging', icon: TriangleAlert, roles: ['admin', 'teacher'],
       badge: (a) => (a.conflicts.filter((c) => c.severity === 'high').length + a.needsArranging.length) || null },
   ]},
+  { section: 'Public', items: [
+    { to: '/public', label: 'Public Portal (no sign-in)', icon: Eye, roles: ['admin', 'teacher', 'student'] },
+  ]},
   { section: 'Resources', items: [
     { to: '/rooms', label: 'Rooms & Labs', icon: DoorOpen, roles: ['admin', 'teacher', 'student'] },
     { to: '/availability', label: 'Staff Availability', icon: UserCheck, roles: ['admin', 'teacher', 'student'],

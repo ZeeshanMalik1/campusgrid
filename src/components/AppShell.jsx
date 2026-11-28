@@ -28,6 +28,7 @@ const TITLES = {
   '/admin/users': ['User Management', 'Add, edit and manage teachers and students'],
   '/student/portal': ['Student Timetable & Clashes', 'Upload schedule, extract classes, and highlight conflicts'],
   '/teacher/messages': ['Class Messaging', 'Send announcements and direct messages to assigned classes'],
+  '/public': ['Public Portal', 'Read-only access to published timetables, courses and rooms — no sign-in'],
 };
 
 const ADMIN_ONLY = ['/import', '/planner', '/settings', '/substitutes', '/admin/users'];
@@ -89,6 +90,32 @@ export default function AppShell({ children }) {
   }
 
   if (!app.user) {
+    if (pathname === '/public') {
+      const [pubTitle, pubSub] = TITLES['/public'];
+      return (
+        <div className="flex h-[100dvh] flex-col overflow-hidden bg-paper text-ink">
+          <header className="no-print flex items-center justify-between gap-3 border-b border-paper-line bg-paper-raised px-4 py-3 sm:px-5">
+            <div className="flex min-w-0 items-center gap-2.5">
+              <div className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-spruce font-display text-lg font-bold text-white">C</div>
+              <div className="min-w-0">
+                <p className="truncate font-display text-[15px] font-bold leading-tight">{pubTitle}</p>
+                <p className="hidden truncate text-[11px] text-ink-soft sm:block">{pubSub}</p>
+              </div>
+            </div>
+            <Button size="sm" icon={ShieldAlert} onClick={() => router.push('/signin')}>Sign In</Button>
+          </header>
+          <main className="print-full flex-1 overflow-y-auto px-3 py-4 sm:px-5">
+            <ErrorBoundary>
+              <div className="animate-fade-in mx-auto w-full max-w-[1280px]">{children}</div>
+            </ErrorBoundary>
+          </main>
+          <Toasts
+            toasts={app.toasts}
+            onClose={(id) => app.setToasts((t) => t.filter((x) => x.id !== id))}
+          />
+        </div>
+      );
+    }
     return (
       <>
         <SignInPage />
