@@ -1,0 +1,30 @@
+{
+  "name": "campusgrid-nextjs",
+  "version": "2.0.0",
+  "description": "University Timetable & Spatial Management System (Next.js Full-Stack)",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0",
+    "seed": "node src/server/seed.js"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "bcryptjs": "^2.4.3",
+    "fflate": "^0.8.3",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.441.0",
+    "mongoose": "^8.9.5",
+    "next": "^15.1.7",
+    "pdfjs-dist": "^5.6.205",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13"
+  }
+}

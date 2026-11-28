@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   Design tokens — light and dark. Every Tailwind colour resolves through
+   these, so the whole app re-contrasts from one place.
+   ========================================================================== */
+:root {
+  --bg: 237 242 241;
+  --surface: 255 255 255;
+  --surface-2: 246 249 248;
+  --line: 222 231 229;
+  --line-strong: 200 213 210;
+  --ink: 11 31 30;
+  --ink-soft: 72 94 91;
+  --ink-faint: 122 143 140;
+  --brand: 14 79 76;
+  --brand-dark: 9 54 52;
+  --brand-tint: 227 241 239;
+  --brand-ink: 10 63 60;
+  --busy: 194 55 42;
+  --busy-tint: 252 235 232;
+  --busy-ink: 158 38 26;
+  --free: 20 125 74;
+  --free-tint: 225 245 233;
+  --free-ink: 13 100 58;
+  --hold: 178 107 10;
+  --hold-tint: 253 244 225;
+  --hold-ink: 138 82 8;
+  --info: 42 91 215;
+  --info-tint: 233 238 252;
+  --info-ink: 33 73 174;
+  --shadow: 15 40 38;
+  --side-a: 10 60 58; --side-b: 6 38 36;
+  --grid-hour: 205 218 215;
+  color-scheme: light;
+}
+.dark {
+  --bg: 7 16 15;
+  --surface: 15 27 26;
+  --surface-2: 20 35 34;
+  --line: 31 50 48;
+  --line-strong: 46 68 65;
+  --ink: 233 241 240;
+  --ink-soft: 163 183 180;
+  --ink-faint: 122 143 140;
+  --brand: 16 128 120;
+  --brand-dark: 9 93 88;
+  --brand-tint: 16 48 46;
+  --brand-ink: 94 234 212;
+  --busy: 220 76 63;
+  --busy-tint: 52 23 20;
+  --busy-ink: 252 165 165;
+  --free: 27 154 92;
+  --free-tint: 15 42 29;
+  --free-ink: 110 231 168;
+  --hold: 194 129 15;
+  --hold-tint: 50 36 8;
+  --hold-ink: 252 211 77;
+  --info: 59 111 224;
+  --info-tint: 20 34 74;
+  --info-ink: 147 180 253;
+  --shadow: 0 0 0;
+  --side-a: 9 26 25; --side-b: 5 14 13;
+  --grid-hour: 40 60 57;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-spruce; }
+  ::selection { background: rgb(var(--brand) / 0.22); }
+  * { scrollbar-color: rgb(var(--line-strong)) transparent; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: rgb(var(--line-strong)); border: 3px solid transparent; background-clip: content-box; border-radius: 99px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgb(var(--ink-faint) / .6); background-clip: content-box; }
+}
+
+@layer components {
+  /* ---------------------------------------------------------------- surfaces */
+  .card { @apply rounded-xl border border-paper-line bg-paper-raised shadow-card; }
+  .card-hd { @apply flex items-center gap-3 border-b border-paper-line px-4 py-3; }
+  .card-bd { @apply p-4; }
+  .panel { @apply rounded-xl border border-paper-line bg-paper-sunken; }
+  .divide-row > * + * { @apply border-t border-paper-line; }
+
+  /* ---------------------------------------------------------------- controls */
+  .btn { @apply inline-flex select-none items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-semibold transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-45 active:translate-y-[0.5px]; }
+  .btn-primary { @apply btn bg-spruce text-white shadow-card hover:bg-spruce-dark; }
+  .btn-ghost { @apply btn border border-paper-line bg-paper-raised text-ink hover:border-paper-strong hover:bg-paper-sunken; }
+  .btn-subtle { @apply btn text-ink-soft hover:bg-paper-sunken hover:text-ink; }
+  .btn-danger { @apply btn bg-busy text-white hover:opacity-90; }
+  .btn-sm { @apply rounded-md px-2.5 py-1.5 text-[12px]; }
+  .btn-icon { @apply rounded-lg border border-paper-line bg-paper-raised p-2 text-ink-soft transition-colors hover:border-paper-strong hover:bg-paper-sunken hover:text-ink; }
+
+  .field { @apply w-full rounded-lg border border-paper-line bg-paper-raised px-3 py-2 text-sm text-ink placeholder:text-ink-faint focus:border-spruce focus:outline-none focus:ring-2 focus:ring-spruce/25; }
+  .field-sm { @apply field px-2 py-1.5 text-[13px]; }
+  select.field { @apply cursor-pointer pr-8; }
+
+  .seg { @apply inline-flex rounded-lg border border-paper-line bg-paper-sunken p-0.5; }
+  .seg-item { @apply rounded-md px-2.5 py-1.5 text-[12px] font-semibold text-ink-soft transition-colors hover:text-ink; }
+  .seg-item-active { @apply bg-paper-raised text-ink shadow-card; }
+
+  /* ------------------------------------------------------------------ chips */
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold leading-5; }
+  .tone-neutral { background: rgb(var(--surface-2)); color: rgb(var(--ink-soft)); border: 1px solid rgb(var(--line)); }
+  .tone-spruce { background: rgb(var(--brand-tint)); color: rgb(var(--brand-ink)); }
+  .tone-busy { background: rgb(var(--busy-tint)); color: rgb(var(--busy-ink)); }
+  .tone-free { background: rgb(var(--free-tint)); color: rgb(var(--free-ink)); }
+  .tone-hold { background: rgb(var(--hold-tint)); color: rgb(var(--hold-ink)); }
+  .tone-info { background: rgb(var(--info-tint)); color: rgb(var(--info-ink)); }
+
+  /* --------------------------------------------------------------- sidebar */
+  .side-link { @apply relative flex items-center gap-2.5 rounded-lg px-3 py-2 text-[13px] font-semibold text-white/75 transition-colors hover:bg-white/10 hover:text-white; }
+  .side-link-active { @apply bg-white/[0.14] text-white; }
+  .side-link-active::before { content: ''; @apply absolute left-0 top-1/2 h-5 w-[3px] -translate-y-1/2 rounded-r bg-white; }
+
+  /* ----------------------------------------------------------------- tables */
+  .tbl { @apply w-full border-collapse text-sm; }
+  .tbl th { @apply border-b border-paper-line px-3 py-2 text-left text-[11px] font-semibold uppercase tracking-wider text-ink-faint; }
+  .tbl td { @apply border-b border-paper-line/70 px-3 py-2 align-middle; }
+  .tbl tbody tr:hover { background: rgb(var(--surface-2)); }
+
+  .tnum { font-variant-numeric: tabular-nums; }
+  .scroll-area { @apply overflow-auto; }
+}
+
+/* ------------------------------------------------------------------ sessions
+   Course blocks are tinted by subject so the week reads at a glance. Eight
+   palettes are picked deterministically from the course code. */
+.subj-0 { --s-bg: rgb(var(--surface-2));          --s-line: rgb(var(--line-strong)); }
+.subj-1 { --s-bg: rgb(14 79 76 / 0.10);           --s-line: rgb(14 79 76 / 0.35); }
+.subj-2 { --s-bg: rgb(42 91 215 / 0.10);          --s-line: rgb(42 91 215 / 0.32); }
+.subj-3 { --s-bg: rgb(126 58 158 / 0.10);         --s-line: rgb(126 58 158 / 0.32); }
+.subj-4 { --s-bg: rgb(178 107 10 / 0.12);         --s-line: rgb(178 107 10 / 0.35); }
+.subj-5 { --s-bg: rgb(20 125 74 / 0.10);          --s-line: rgb(20 125 74 / 0.32); }
+.subj-6 { --s-bg: rgb(190 60 100 / 0.10);         --s-line: rgb(190 60 100 / 0.30); }
+.subj-7 { --s-bg: rgb(60 90 110 / 0.12);          --s-line: rgb(60 90 110 / 0.32); }
+.dark .subj-1 { --s-bg: rgb(45 212 191 / 0.14);   --s-line: rgb(45 212 191 / 0.38); }
+.dark .subj-2 { --s-bg: rgb(129 161 255 / 0.14);  --s-line: rgb(129 161 255 / 0.38); }
+.dark .subj-3 { --s-bg: rgb(196 150 240 / 0.14);  --s-line: rgb(196 150 240 / 0.38); }
+.dark .subj-4 { --s-bg: rgb(252 211 77 / 0.14);   --s-line: rgb(252 211 77 / 0.36); }
+.dark .subj-5 { --s-bg: rgb(110 231 168 / 0.14);  --s-line: rgb(110 231 168 / 0.36); }
+.dark .subj-6 { --s-bg: rgb(249 168 212 / 0.14);  --s-line: rgb(249 168 212 / 0.36); }
+.dark .subj-7 { --s-bg: rgb(148 180 200 / 0.14);  --s-line: rgb(148 180 200 / 0.36); }
+
+.session { background: var(--s-bg); border-color: var(--s-line); }
+.session:hover { box-shadow: 0 10px 24px -14px rgb(var(--shadow) / .55); }
+.session-live { box-shadow: 0 0 0 2px rgb(var(--free) / .55), 0 10px 24px -14px rgb(var(--shadow) / .5); }
+
+/* ------------------------------------------------------------------ chrome */
+.toast { animation: slide-right .22s cubic-bezier(.2,.8,.2,1); }
+.popover { animation: slide-up .16s cubic-bezier(.2,.8,.2,1); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* ------------------------------------------------------------------- print */
+@page { size: A4 landscape; margin: 10mm; }
+@media print {
+  body { background: #fff !important; color: #000 !important; }
+  .no-print, aside, header, .toast { display: none !important; }
+  .print-full { position: static !important; overflow: visible !important; height: auto !important; }
+  .card { box-shadow: none !important; border-color: #d5dcdb !important; }
+  main { overflow: visible !important; padding: 0 !important; }
+}

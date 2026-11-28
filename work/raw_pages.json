@@ -1,0 +1,3902 @@
+[
+ {
+  "page": 1,
+  "kind": "nav",
+  "classes": []
+ },
+ {
+  "page": 2,
+  "kind": "nav",
+  "classes": []
+ },
+ {
+  "page": 3,
+  "kind": "grid",
+  "label": "Department of Software Engineering NAB CR-224",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     120.8
+    ],
+    "lines": [
+     "Programming Fundamentals #CMPC-",
+     "5201",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Saud Bin Tahir (08:00 - 10:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     123.0,
+     198.0
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Anum Sajjad (10:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     200.2,
+     275.2
+    ],
+    "lines": [
+     "Object Oriented Analysis & Design",
+     "#SEDE-6202",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Farhana Sharif (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     277.5,
+     353.2
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1 Practical",
+     "Hadia Abu Bakar (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     355.5,
+     422.2
+    ],
+    "lines": [
+     "Cyber Security #SESC-304",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Areeba Zarnab (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     424.5,
+     492.8
+    ],
+    "lines": [
+     "Database Systems #CMPC-5203",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Practical",
+     "Saud Bin Tahir (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Software Quality Engineering",
+     "#SECC-302",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Quasira Ramzan (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     108.0,
+     183.0
+    ],
+    "lines": [
+     "Skill Development #SKD-101",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Dr. Muhammad Summair Raza (09:30",
+     "- 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     185.2,
+     252.8
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Mansoor Ahmad (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     255.0,
+     314.2
+    ],
+    "lines": [
+     "Web Engineering #SECC-304",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Mavra Abbas (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     316.5,
+     384.8
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Practical",
+     "Hadia Abu Bakar (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     387.0,
+     462.0
+    ],
+    "lines": [
+     "Software Quality Engineering",
+     "#SEDC-6201",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Abid Rafique (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Anum Sajjad (08:00 - 09:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     115.5,
+     198.0
+    ],
+    "lines": [
+     "Programming Fundamentals #CMPC-",
+     "5201",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Saud Bin Tahir (09:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     200.2,
+     275.2
+    ],
+    "lines": [
+     "Mathematics I #URCM-5107",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Dr. Saima Naheed (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     277.5,
+     344.2
+    ],
+    "lines": [
+     "Object Oriented Analysis & Design",
+     "#SEDE-6202",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Farhana Sharif (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     346.5,
+     422.2
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1 Practical",
+     "Okasha Sarwar (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     424.5,
+     492.0
+    ],
+    "lines": [
+     "Software Project Management",
+     "#SECC-401",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Mehak Saleem (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     114.8
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1 Practical",
+     "Anum Sajjad (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     117.0,
+     191.2
+    ],
+    "lines": [
+     "Mathematics I #URCM-5107",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Dr. Saima Naheed (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     193.5,
+     261.0
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Mansoor Ahmad (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     263.2,
+     338.2
+    ],
+    "lines": [
+     "Software Construction &",
+     "Development #SEDC-5201",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Anum Sajjad (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     340.5,
+     414.8
+    ],
+    "lines": [
+     "Advanced Requirements Engineering",
+     "#SECC-701",
+     "MS Software Engineering Self",
+     "Support 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Dr. Afzal Badshah (14:00 - 17:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Database Systems #CMPC-5203",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Saud Bin Tahir (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     100.5,
+     168.0
+    ],
+    "lines": [
+     "Database Systems #CMPC-5203",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Saud Bin Tahir (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     170.2,
+     245.2
+    ],
+    "lines": [
+     "Mathematics I #URCM-5107",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Dr. Asifa Ilyas (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     247.5,
+     315.8
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Hadia Abu Bakar (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     39.0,
+     120.8
+    ],
+    "lines": [
+     "Software Testing and Quality",
+     "Assurance #SECC-703",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Spring 2026-2028 )",
+     "Semester#2",
+     "Dr. Muhammad Summair Raza (11:00",
+     "- 14:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     123.0,
+     205.5
+    ],
+    "lines": [
+     "Natural Language Processing #CSEC-",
+     "720",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Fall 2025-2027 )",
+     "Semester#3",
+     "Dr. Muhammad Summair Raza (14:00",
+     "- 17:00)"
+    ]
+   },
+   {
+    "day": "Sunday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Advanced Artificial Intelligence",
+     "#CSEC-717",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Spring 2026-2028 )",
+     "Semester#2",
+     "Dr. Afzal Badshah (13:00 - 16:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 4,
+  "kind": "grid",
+  "label": "Department of Software Engineering NAB CR-225",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     120.8
+    ],
+    "lines": [
+     "Programming Fundamentals #CMPC-",
+     "5201",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Naveed Ahmad (08:00 - 10:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     123.0,
+     205.5
+    ],
+    "lines": [
+     "Programming Fundamentals #CMPC-",
+     "5201",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Naveed Ahmad (10:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     207.8,
+     282.8
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Okasha Sarwar (12:00 - 13:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     285.0,
+     359.2
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Okasha Sarwar (13:00 - 14:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     361.5,
+     429.0
+    ],
+    "lines": [
+     "Linear Algebra #MATH-5102",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Dr. Zafar Iqbal (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     431.2,
+     499.5
+    ],
+    "lines": [
+     "Digital Logic Design #CMPC-5204",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2 Practical",
+     "Hadiqa Afzal (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Mansoor Ahmad (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     100.5,
+     168.0
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Mansoor Ahmad (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     170.2,
+     237.8
+    ],
+    "lines": [
+     "Software Requirement Engineering",
+     "#SEDC-6204",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Quasira Ramzan (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     240.0,
+     308.2
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Practical",
+     "Mehak Saleem (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     310.5,
+     377.2
+    ],
+    "lines": [
+     "Multivariable Calculus #MATH-5101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Dr. Asifa Ilyas (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     379.5,
+     454.5
+    ],
+    "lines": [
+     "Final Year Project - I #CMPC-401",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Dr. Muhammad Ramzan (15:30 -",
+     "17:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     120.8
+    ],
+    "lines": [
+     "Programming Fundamentals #CMPC-",
+     "5201",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Naveed Ahmad (08:00 - 10:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     123.0,
+     205.5
+    ],
+    "lines": [
+     "Programming Fundamentals #CMPC-",
+     "5201",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Naveed Ahmad (10:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     207.8,
+     283.5
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1 Practical",
+     "Okasha Sarwar (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     285.8,
+     353.2
+    ],
+    "lines": [
+     "Linear Algebra #MATH-5102",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Dr. Zafar Iqbal (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     355.5,
+     429.8
+    ],
+    "lines": [
+     "Final Year Project - I #CMPC-401",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Dr. Muhammad Ramzan (15:30 -",
+     "17:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Mansoor Ahmad (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     100.5,
+     168.0
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Mansoor Ahmad (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     170.2,
+     246.0
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1 Practical",
+     "Anum Sajjad (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     248.2,
+     315.8
+    ],
+    "lines": [
+     "Computer Architecture #CSDC-",
+     "6202",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Arooj Fatima (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     318.0,
+     384.8
+    ],
+    "lines": [
+     "Software Construction &",
+     "Development #SEDC-5201",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Anum Sajjad (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Mathematics I #URCM-5107",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Dr. Saima Naheed (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     115.5,
+     190.5
+    ],
+    "lines": [
+     "Introduction to Management",
+     "#URCA-5101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Mr. Ghulam Rasul (10:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     192.8,
+     261.0
+    ],
+    "lines": [
+     "Database Systems #CMPC-5203",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2 Practical",
+     "Saud Bin Tahir (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Advanced Requirements Engineering",
+     "#SECC-701",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Dr. Afzal Badshah (13:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Sunday",
+    "y": [
+     39.0,
+     120.8
+    ],
+    "lines": [
+     "Advanced Software Project",
+     "Management #SECC-704",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Spring 2026-2028 )",
+     "Semester#2",
+     "Dr. Muhammad Ramzan (10:00 -",
+     "13:00)"
+    ]
+   },
+   {
+    "day": "Sunday",
+    "y": [
+     123.0,
+     198.0
+    ],
+    "lines": [
+     "Research Methdology #SEEC-705",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Dr. Muhammad Ramzan (13:00 -",
+     "16:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 5,
+  "kind": "grid",
+  "label": "Department of Software Engineering NAB CR-226",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Linear Algebra #MATH-5102",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Dr. Zafar Iqbal (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     100.5,
+     160.5
+    ],
+    "lines": [
+     "Final Year Project - I #CMPC-401",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Dr. Afzal Badshah (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     162.8,
+     222.8
+    ],
+    "lines": [
+     "Multivariable Calculus #MATH-5101",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Dr. Asifa Ilyas (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     225.0,
+     291.8
+    ],
+    "lines": [
+     "Database Systems #CMPC-5203",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Saud Bin Tahir (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     294.0,
+     362.2
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Ms Hafiza Anila Sajid (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     364.5,
+     432.8
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Ms. Usma (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Object Oriented Analysis & Design",
+     "#SEDE-6202",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Farhana Sharif (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     108.0,
+     168.0
+    ],
+    "lines": [
+     "Information Security #CMPC-302",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Saima Aslam (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     170.2,
+     245.2
+    ],
+    "lines": [
+     "Object Oriented Analysis & Design",
+     "#SEDE-6202",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Farhana Sharif (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     247.5,
+     314.2
+    ],
+    "lines": [
+     "Data Mining #SEEC-419",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Mavra Abbas (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     316.5,
+     391.5
+    ],
+    "lines": [
+     "Enterprise Resource Planning",
+     "Systems #SEEC-406",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Ms Hafiza Anila Sajid (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Object Oriented Programming",
+     "#CMPC-5202",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Dr. Afzal Badshah (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     115.5,
+     190.5
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Hadia Abu Bakar (10:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     192.8,
+     268.5
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1 Practical",
+     "Hadia Abu Bakar (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     270.8,
+     339.0
+    ],
+    "lines": [
+     "Database Systems #CMPC-5203",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Practical",
+     "Saud Bin Tahir (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     341.2,
+     408.8
+    ],
+    "lines": [
+     "Software Quality Engineering",
+     "#SEDC-6201",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Abid Rafique (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     411.0,
+     477.8
+    ],
+    "lines": [
+     "Object Oriented Programming",
+     "#CMPC-5202",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Dr. Afzal Badshah (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Artificial Intelligence #SEEC-301",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Kinza Hanif (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     100.5,
+     160.5
+    ],
+    "lines": [
+     "Artificial Intelligence #SEEC-301",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Kinza Hanif (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     162.8,
+     237.8
+    ],
+    "lines": [
+     "Mathematics I #URCM-5107",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Dr. Saima Naheed (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     240.0,
+     314.2
+    ],
+    "lines": [
+     "Computer Architecture #CSDC-",
+     "6202",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Nazia Abbas (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     316.5,
+     384.0
+    ],
+    "lines": [
+     "Digital Logic Design #CMPC-5204",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Hadiqa Afzal (14:00 - 15:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     386.2,
+     453.0
+    ],
+    "lines": [
+     "Digital Logic Design #CMPC-5204",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Hadiqa Afzal (15:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Cyber Security #SESC-304",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Kinza Hanif (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     100.5,
+     160.5
+    ],
+    "lines": [
+     "Multivariable Calculus #MATH-5101",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Dr. Asifa Ilyas (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     162.8,
+     230.2
+    ],
+    "lines": [
+     "Skill Development #SKD-101",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Dr. Muhammad Summair Raza (11:00",
+     "- 12:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     232.5,
+     306.8
+    ],
+    "lines": [
+     "Enterprise Resource Planning",
+     "Systems #SEEC-406",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Ms Hafiza Anila Sajid (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Machine Learning #CSEC-701",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Fall 2025-2027 )",
+     "Semester#3",
+     "Dr. Muhammad Ramzan (11:00 -",
+     "14:00)"
+    ]
+   },
+   {
+    "day": "Sunday",
+    "y": [
+     39.0,
+     120.8
+    ],
+    "lines": [
+     "Advanced Software System",
+     "Architecture #SECC-702",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Dr. Muhammad Summair Raza (10:00",
+     "- 13:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 6,
+  "kind": "grid",
+  "label": "Department of Software Engineering NAB CR-227",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Cyber Security #SESC-304",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Kinza Hanif (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     100.5,
+     175.5
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Hadia Abu Bakar (10:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     177.8,
+     245.2
+    ],
+    "lines": [
+     "Organization Behaviour #BUSB-401",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Rao Naveed Iqbal (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     247.5,
+     306.8
+    ],
+    "lines": [
+     "Professional Practice #SESC-306",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Farhana Sharif (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     309.0,
+     384.0
+    ],
+    "lines": [
+     "Software Requirement Engineering",
+     "#SEDC-6204",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Quasira Ramzan (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     386.2,
+     460.5
+    ],
+    "lines": [
+     "Computer Architecture #CSDC-",
+     "6202",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Nazia Abbas (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Enterprise Resource Planning",
+     "Systems #SEEC-406",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Mavra Abbas (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     108.0,
+     168.0
+    ],
+    "lines": [
+     "Organization Behaviour #BUSB-401",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Anam Rafique (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     170.2,
+     245.2
+    ],
+    "lines": [
+     "Software Quality Engineering",
+     "#SEDC-6201",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Abid Rafique (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     247.5,
+     314.2
+    ],
+    "lines": [
+     "Introduction to Management",
+     "#URCA-5101",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Mr. Ghulam Rasul (14:00 - 15:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     316.5,
+     384.0
+    ],
+    "lines": [
+     "Introduction to Management",
+     "#URCA-5101",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Mr. Ghulam Rasul (15:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Software Design & Architecture",
+     "#SEDC-5101",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Okasha Sarwar (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     108.0,
+     168.0
+    ],
+    "lines": [
+     "Professional Practice #SESC-306",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Farhana Sharif (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     170.2,
+     245.2
+    ],
+    "lines": [
+     "Software Requirement Engineering",
+     "#SEDC-6204",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Quasira Ramzan (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     247.5,
+     314.2
+    ],
+    "lines": [
+     "Organization Behaviour #BUSB-401",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Anam Rafique (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     316.5,
+     391.5
+    ],
+    "lines": [
+     "Final Year Project - I #CMPC-401",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Dr. Muhammad Ramzan (14:00 -",
+     "15:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Software Engineering #CMPC-5101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Abid Rafique (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     108.0,
+     175.5
+    ],
+    "lines": [
+     "Software Construction &",
+     "Development #SEDC-5201",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Anum Sajjad (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     177.8,
+     252.8
+    ],
+    "lines": [
+     "Mathematics I #URCM-5107",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Dr. Asifa Ilyas (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     255.0,
+     336.8
+    ],
+    "lines": [
+     "Calculus and Analytic Geometry",
+     "#URCQ-5102",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Dr. Syed Ali Haider shah (12:30 -",
+     "14:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     339.0,
+     414.0
+    ],
+    "lines": [
+     "Software Quality Engineering",
+     "#SEDC-6201",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Abid Rafique (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Ms. Usma (08:00 - 09:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     108.0,
+     183.0
+    ],
+    "lines": [
+     "Skill Development #SKD-101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Dr. Muhammad Summair Raza (09:30",
+     "- 11:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     185.2,
+     260.2
+    ],
+    "lines": [
+     "Software Design & Architecture",
+     "#SEDC-5101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Okasha Sarwar (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     262.5,
+     330.8
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5 Practical",
+     "Mehak Saleem (12:30 - 14:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 7,
+  "kind": "grid",
+  "label": "Department of Communication and Media Studies NAB CR- 236 Department of Communication and Media Studies NAB CR- 237",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Software Requirement Engineering",
+     "#SEDC-6204",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Quasira Ramzan (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Ms. Usma (11:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     108.0,
+     168.0
+    ],
+    "lines": [
+     "Database Systems #CMPC-5203",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Saud Bin Tahir (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Hadia Abu Bakar (09:30 - 10:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     108.0,
+     175.5
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Ms. Usma (10:30 - 11:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     177.8,
+     245.2
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Ms Hafiza Anila Sajid (11:30 - 12:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     247.5,
+     306.8
+    ],
+    "lines": [
+     "Digital Logic Design #CMPC-5204",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Mavra Abbas (14:00 - 15:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     312.8,
+     372.8
+    ],
+    "lines": [
+     "Digital Logic Design #CMPC-5204",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Mavra Abbas (09:30 - 10:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     375.0,
+     443.2
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Practical",
+     "Mehak Saleem (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     445.5,
+     512.2
+    ],
+    "lines": [
+     "Organization Behaviour #BUSB-401",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Rao Naveed Iqbal (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Software Quality Engineering",
+     "#SEDC-6201",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Abid Rafique (08:00 - 09:30)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 8,
+  "kind": "grid",
+  "label": "Department of Software Engineering MAB L-03",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Aftab Haider Naqvi (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     100.5,
+     175.5
+    ],
+    "lines": [
+     "Object Oriented Analysis & Design",
+     "#SEDE-6202",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Farhana Sharif (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     177.8,
+     237.8
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Hadia Abu Bakar (11:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     240.0,
+     299.2
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Alishba Haider (12:00 - 13:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     301.5,
+     361.5
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Anum Sajjad (13:00 - 14:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     363.8,
+     432.0
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Ms. Usma (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     434.2,
+     502.5
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5 Practical",
+     "Mehak Saleem (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     107.2
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Aftab Haider Naqvi (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     109.5,
+     176.2
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Aftab Haider Naqvi (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     178.5,
+     247.5
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Practical",
+     "Alishba Haider (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     249.8,
+     324.0
+    ],
+    "lines": [
+     "Software Design & Architecture",
+     "#SEDC-5101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Okasha Sarwar (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     326.2,
+     394.5
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5 Practical",
+     "Mehak Saleem (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     396.8,
+     465.0
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Aftab Haider Naqvi (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     114.8
+    ],
+    "lines": [
+     "Object Oriented Programming",
+     "#CMPC-5202",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Practical",
+     "Abu Bakar Ubaid (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     117.0,
+     185.2
+    ],
+    "lines": [
+     "Digital Logic Design #CMPC-5204",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Practical",
+     "Mavra Abbas (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     187.5,
+     255.8
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Practical",
+     "Aftab Haider Naqvi (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     258.0,
+     326.2
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Hadia Abu Bakar (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     328.5,
+     403.5
+    ],
+    "lines": [
+     "Introduction to Management",
+     "#URCA-5101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Mr. Ghulam Rasul (14:00 - 15:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     405.8,
+     474.0
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Ms. Usma (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     114.8
+    ],
+    "lines": [
+     "Object Oriented Programming",
+     "#CMPC-5202",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Practical",
+     "Abu Bakar Ubaid (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     117.0,
+     191.2
+    ],
+    "lines": [
+     "Calculus and Analytic Geometry",
+     "#URCQ-5102",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Dr. Syed Ali Haider shah (09:30 -",
+     "11:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     193.5,
+     261.0
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Hadia Abu Bakar (11:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     263.2,
+     330.8
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Ms. Usma (12:00 - 13:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     333.0,
+     407.2
+    ],
+    "lines": [
+     "Introduction to Management",
+     "#URCA-5101",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Mr. Ghulam Rasul (13:00 - 14:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     409.5,
+     477.0
+    ],
+    "lines": [
+     "Multivariable Calculus #MATH-5101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Dr. Asifa Ilyas (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     479.2,
+     546.0
+    ],
+    "lines": [
+     "Enterprise Resource Planning",
+     "Systems #SEEC-406",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Mavra Abbas (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     107.2
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Practical",
+     "Hadia Abu Bakar (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     109.5,
+     176.2
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Hadia Abu Bakar (09:30 - 10:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     178.5,
+     246.0
+    ],
+    "lines": [
+     "Software Engineering #CMPC-5101",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Abid Rafique (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     248.2,
+     316.5
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Practical",
+     "Alishba Haider (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     318.8,
+     387.0
+    ],
+    "lines": [
+     "Digital Logic Design #CMPC-5204",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Practical",
+     "Mavra Abbas (15:30 - 17:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 9,
+  "kind": "grid",
+  "label": "Department of Software Engineering NAB L-02",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Advanced Artificial Intelligence",
+     "#CSEC-717",
+     "MS Software Engineering Self",
+     "Support 1 ( Spring 2026-2028 )",
+     "Semester#2",
+     "Dr. Afzal Badshah (11:00 - 14:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     115.5,
+     190.5
+    ],
+    "lines": [
+     "Research Methdology #SEEC-705",
+     "MS Software Engineering Self",
+     "Support 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Dr. Muhammad Ramzan (14:00 -",
+     "17:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Data Mining #SEEC-419",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Saima Aslam (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     100.5,
+     168.0
+    ],
+    "lines": [
+     "Data Mining #SEEC-419",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Nazia Abbas (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     170.2,
+     245.2
+    ],
+    "lines": [
+     "Final Year Project - I #CMPC-401",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Dr. Muhammad Ramzan (12:30 -",
+     "14:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     247.5,
+     329.2
+    ],
+    "lines": [
+     "Software Testing and Quality",
+     "Assurance #SECC-703",
+     "MS Software Engineering Self",
+     "Support 1 ( Spring 2026-2028 )",
+     "Semester#2",
+     "Dr. Muhammad Summair Raza (14:00",
+     "- 17:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Data Mining #SEEC-419",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Saima Aslam (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     100.5,
+     175.5
+    ],
+    "lines": [
+     "Object Oriented Programming",
+     "#CMPC-5202",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Dr. Afzal Badshah (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     177.8,
+     245.2
+    ],
+    "lines": [
+     "Software Engineering #CMPC-5101",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Abid Rafique (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     247.5,
+     306.8
+    ],
+    "lines": [
+     "Final Year Project - I #CMPC-401",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Dr. Afzal Badshah (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     309.0,
+     391.5
+    ],
+    "lines": [
+     "Advanced Software System",
+     "Architecture #SECC-702",
+     "MS Software Engineering Self",
+     "Support 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Dr. Muhammad Summair Raza (14:00",
+     "- 17:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Data Mining #SEEC-419",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Mavra Abbas (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     108.0,
+     190.5
+    ],
+    "lines": [
+     "Natural Language Processing #CSEC-",
+     "720",
+     "MS Software Engineering Self",
+     "Support 1 ( Fall 2025-2027 )",
+     "Semester#3",
+     "Dr. Muhammad Summair Raza (14:00",
+     "- 17:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Cyber Security #SESC-304",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Areeba Zarnab (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     108.0,
+     183.0
+    ],
+    "lines": [
+     "Advanced Software Project",
+     "Management #SECC-704",
+     "MS Software Engineering Self",
+     "Support 1 ( Spring 2026-2028 )",
+     "Semester#2",
+     "Abid Rafique (14:00 - 17:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 10,
+  "kind": "grid",
+  "label": "Department of Software Engineering NAB CR-240",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Object Oriented Programming",
+     "#CMPC-5202",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Dr. Afzal Badshah (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     108.0,
+     183.8
+    ],
+    "lines": [
+     "Object Oriented Programming",
+     "#CMPC-5202",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2 Practical",
+     "Abu Bakar Ubaid (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     186.0,
+     253.5
+    ],
+    "lines": [
+     "Mathematics II #URCM-5108",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Dr. Uzma Ahmad (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     255.8,
+     315.8
+    ],
+    "lines": [
+     "Mathematics II #URCM-5108",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Dr. Uzma Ahmad (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     318.0,
+     386.2
+    ],
+    "lines": [
+     "Digital Logic Design #CMPC-5204",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2 Practical",
+     "Hadiqa Afzal (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     388.5,
+     456.8
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Ms Hafiza Anila Sajid (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     113.2
+    ],
+    "lines": [
+     "Introduction to Management",
+     "#URCA-5101",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Mr. Ghulam Rasul (08:00 - 09:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     115.5,
+     190.5
+    ],
+    "lines": [
+     "Software Requirement Engineering",
+     "#SEDC-6204",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Quasira Ramzan (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     192.8,
+     275.2
+    ],
+    "lines": [
+     "Calculus and Analytic Geometry",
+     "#URCQ-5102",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Dr. Syed Ali Haider shah (11:00 -",
+     "12:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     277.5,
+     359.2
+    ],
+    "lines": [
+     "Calculus and Analytic Geometry",
+     "#URCQ-5102",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Dr. Syed Ali Haider shah (12:30 -",
+     "14:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     361.5,
+     436.5
+    ],
+    "lines": [
+     "Object Oriented Analysis & Design",
+     "#SEDE-6202",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Farhana Sharif (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     438.8,
+     513.0
+    ],
+    "lines": [
+     "Computer Architecture #CSDC-",
+     "6202",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Nazia Abbas (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Software Quality Engineering",
+     "#SECC-302",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Quasira Ramzan (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     108.0,
+     175.5
+    ],
+    "lines": [
+     "Software Requirement Engineering",
+     "#SEDC-6204",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Quasira Ramzan (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     177.8,
+     237.8
+    ],
+    "lines": [
+     "Information Security #CMPC-302",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Saima Aslam (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     240.0,
+     306.8
+    ],
+    "lines": [
+     "Software Engineering #CMPC-5101",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Abid Rafique (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     309.0,
+     377.2
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Ms Hafiza Anila Sajid (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     379.5,
+     454.5
+    ],
+    "lines": [
+     "Computer Architecture #CSDC-",
+     "6202",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Nazia Abbas (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     107.2
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Practical",
+     "Aftab Haider Naqvi (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     109.5,
+     176.2
+    ],
+    "lines": [
+     "Computer Architecture #CSDC-",
+     "6202",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Arooj Fatima (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     178.5,
+     238.5
+    ],
+    "lines": [
+     "Mathematics II #URCM-5108",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Dr. Uzma Ahmad (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     240.8,
+     308.2
+    ],
+    "lines": [
+     "Organization Behaviour #BUSB-401",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Anam Rafique (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     310.5,
+     377.2
+    ],
+    "lines": [
+     "Data Mining #SEEC-419",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Nazia Abbas (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     379.5,
+     447.0
+    ],
+    "lines": [
+     "Cyber Security #SESC-304",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Areeba Zarnab (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Software Design & Architecture",
+     "#SEDC-5101",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Okasha Sarwar (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     108.0,
+     176.2
+    ],
+    "lines": [
+     "Operating Systems #CMPC-6201",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5 Practical",
+     "Mehak Saleem (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     178.5,
+     253.5
+    ],
+    "lines": [
+     "Calculus and Analytic Geometry",
+     "#URCQ-5102",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Dr. Syed Ali Haider shah (11:00 -",
+     "12:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     255.8,
+     324.0
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Aftab Haider Naqvi (15:30 - 17:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 11,
+  "kind": "grid",
+  "label": "Department of Software Engineering NAB Hall-2 Second Floor",
+  "classes": [
+   {
+    "day": "Monday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Hadia Abu Bakar (08:00 - 09:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     108.0,
+     176.2
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Aftab Haider Naqvi (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     178.5,
+     253.5
+    ],
+    "lines": [
+     "Machine Learning #CSEC-701",
+     "MS Software Engineering Self",
+     "Support 1 ( Fall 2025-2027 )",
+     "Semester#3",
+     "Dr. Muhammad Ramzan (11:00 -",
+     "14:00)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     255.8,
+     315.8
+    ],
+    "lines": [
+     "Organization Behaviour #BUSB-401",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2023-2027 ) Semester#7",
+     "Anam Rafique (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Monday",
+    "y": [
+     318.0,
+     377.2
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Anum Sajjad (15:30 - 16:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     107.2
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Practical",
+     "Anum Sajjad (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     109.5,
+     177.8
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Practical",
+     "Anum Sajjad (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     180.0,
+     248.2
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Hadia Abu Bakar (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     250.5,
+     318.0
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Aftab Haider Naqvi (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     320.2,
+     388.5
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Ms Hafiza Anila Sajid (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     390.8,
+     457.5
+    ],
+    "lines": [
+     "Software Project Management",
+     "#SECC-401",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Mehak Saleem (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Software Engineering #CMPC-5101",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Abid Rafique (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     100.5,
+     160.5
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Aftab Haider Naqvi (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     162.8,
+     231.0
+    ],
+    "lines": [
+     "Database Systems #CMPC-5203",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2 Practical",
+     "Saud Bin Tahir (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     233.2,
+     293.2
+    ],
+    "lines": [
+     "Web Engineering #SECC-304",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2024-2028 ) Semester#6",
+     "Mavra Abbas (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     295.5,
+     363.8
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Hadia Abu Bakar (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     366.0,
+     440.2
+    ],
+    "lines": [
+     "Enterprise Resource Planning",
+     "Systems #SEEC-406",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Ms Hafiza Anila Sajid (15:30 - 17:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     107.2
+    ],
+    "lines": [
+     "Artificial Intelligence #CMPC-5207",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3 Practical",
+     "Ms. Usma (08:00 - 09:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     109.5,
+     176.2
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Aftab Haider Naqvi (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     178.5,
+     253.5
+    ],
+    "lines": [
+     "Software Quality Engineering",
+     "#SEDC-6201",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Abid Rafique (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     255.8,
+     323.2
+    ],
+    "lines": [
+     "Mathematics II #URCM-5108",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Dr. Uzma Ahmad (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     325.5,
+     399.8
+    ],
+    "lines": [
+     "Enterprise Resource Planning",
+     "Systems #SEEC-406",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Ms Hafiza Anila Sajid (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     402.0,
+     469.5
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Ms Hafiza Anila Sajid (15:30 - 16:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Software Engineering #CMPC-5101",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Abid Rafique (09:30 - 11:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     100.5,
+     160.5
+    ],
+    "lines": [
+     "Linear Algebra #MATH-5102",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Dr. Zafar Iqbal (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     162.8,
+     230.2
+    ],
+    "lines": [
+     "Data Structures #CMPC-5205",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Aftab Haider Naqvi (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     232.5,
+     299.2
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Ms Hafiza Anila Sajid (14:00 - 15:00)"
+    ]
+   },
+   {
+    "day": "Friday",
+    "y": [
+     301.5,
+     369.0
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Ms Hafiza Anila Sajid (15:00 - 16:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 12,
+  "kind": "grid",
+  "label": "Department of Islamic Studies AB-CR-NO-75",
+  "classes": [
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     120.8
+    ],
+    "lines": [
+     "Calculus and Analytic Geometry",
+     "#URCQ-5102",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2025-2029 )",
+     "Semester#3",
+     "Dr. Syed Ali Haider shah (14:00 -",
+     "15:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Cyber Security #SESC-304",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2023-2027 )",
+     "Semester#7",
+     "Areeba Zarnab (11:00 - 12:30)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     108.0,
+     183.0
+    ],
+    "lines": [
+     "Software Construction &",
+     "Development #SEDC-5201",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Anum Sajjad (12:30 - 14:00)"
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "y": [
+     185.2,
+     261.0
+    ],
+    "lines": [
+     "Object Oriented Programming",
+     "#CMPC-5202",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2 Practical",
+     "Abu Bakar Ubaid (14:00 - 15:30)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Information Security #CMPC-5206",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Alishba Haider (11:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Thursday",
+    "y": [
+     100.5,
+     160.5
+    ],
+    "lines": [
+     "Computer Networks #CMPC-5208",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2025-2029 ) Semester#3",
+     "Hadia Abu Bakar (12:00 - 13:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 13,
+  "kind": "grid",
+  "label": "Online",
+  "classes": [
+   {
+    "day": "Tuesday",
+    "y": [
+     39.0,
+     105.8
+    ],
+    "lines": [
+     "Combined Class (982)",
+     "Understanding of Quran - I #URCG-",
+     "5129",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Faisal imran (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     108.0,
+     175.5
+    ],
+    "lines": [
+     "Combined Class (980)",
+     "Understanding of Quran - I #URCG-",
+     "5129",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Mazhar Abbas (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     177.8,
+     244.5
+    ],
+    "lines": [
+     "Combined Class (980)",
+     "Understanding of Quran - I #URCG-",
+     "5129",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Mazhar Abbas (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     246.8,
+     314.2
+    ],
+    "lines": [
+     "Combined Class (981)",
+     "Understanding of Quran - I #URCG-",
+     "5129",
+     "MS Software Engineering Self",
+     "Support 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Hussain Akram mohayyodin (08:00 -",
+     "11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     316.5,
+     383.2
+    ],
+    "lines": [
+     "Combined Class (981)",
+     "Understanding of Quran - I #URCG-",
+     "5129",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Hussain Akram mohayyodin (08:00 -",
+     "11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     385.5,
+     445.5
+    ],
+    "lines": [
+     "Combined Class (973)",
+     "Understanding of Quran - II #URCG-",
+     "5130",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Mafia Mushtaq (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     447.8,
+     499.5
+    ],
+    "lines": [
+     "Combined Class (973)",
+     "Understanding of Quran - II #URCG-",
+     "5130",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Mafia Mushtaq (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "y": [
+     501.8,
+     546.8
+    ],
+    "lines": [
+     "Combined Class (972)",
+     "Expository Writing #URCG-5119",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Aleena Rehman (11:00 - 14:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     39.0,
+     98.2
+    ],
+    "lines": [
+     "Combined Class (959)",
+     "Functional English #URCG-5118",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Zainab Shoukat (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     100.5,
+     160.5
+    ],
+    "lines": [
+     "Combined Class (959)",
+     "Functional English #URCG-5118",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Zainab Shoukat (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     162.8,
+     222.0
+    ],
+    "lines": [
+     "Combined Class (958)",
+     "Functional English #URCG-5118",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Najam ul Hassan (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     224.2,
+     284.2
+    ],
+    "lines": [
+     "Combined Class (975)",
+     "Understanding of Quran - II #URCG-",
+     "5130",
+     "MS Software Engineering Self",
+     "Support 1 ( Spring 2026-2028 )",
+     "Semester#2",
+     "Rahat khan (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     286.5,
+     345.8
+    ],
+    "lines": [
+     "Combined Class (975)",
+     "Understanding of Quran - II #URCG-",
+     "5130",
+     "MS Software Engineering (Weekend)",
+     "Self Support 1 ( Spring 2026-2028 )",
+     "Semester#2",
+     "Rahat khan (08:00 - 11:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     348.0,
+     400.5
+    ],
+    "lines": [
+     "Combined Class (1106)",
+     "Ideology and Constitution of",
+     "Pakistan #URCG-5122",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Waheed uz Zaman (08:00 - 10:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     402.8,
+     462.0
+    ],
+    "lines": [
+     "Combined Class (1106)",
+     "Ideology and Constitution of",
+     "Pakistan #URCG-5122",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Waheed uz Zaman (08:00 - 10:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     464.2,
+     516.8
+    ],
+    "lines": [
+     "Combined Class (978)",
+     "Pakistan Studies #URCG-5128",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Dr. Ahmad Riaz ul Huda (10:00 -",
+     "12:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 14,
+  "kind": "grid",
+  "label": "",
+  "classes": [
+   {
+    "day": "Tuesday",
+    "y": [
+     36.8,
+     69.8
+    ],
+    "lines": [
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Aleena Rehman (11:00 - 14:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     36.8,
+     96.8
+    ],
+    "lines": [
+     "Combined Class (978)",
+     "Pakistan Studies #URCG-5128",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Dr. Ahmad Riaz ul Huda (10:00 -",
+     "12:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     99.0,
+     143.2
+    ],
+    "lines": [
+     "Combined Class (985)",
+     "Entrepreneurship #URCG-5124",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Areeba Shahzad (10:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     145.5,
+     198.0
+    ],
+    "lines": [
+     "Combined Class (985)",
+     "Entrepreneurship #URCG-5124",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Areeba Shahzad (10:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     200.2,
+     244.5
+    ],
+    "lines": [
+     "Combined Class (985)",
+     "Entrepreneurship #URCG-5124",
+     "BS in Software Engineering Regular 1",
+     "( Fall 2024-2028 ) Semester#5",
+     "Areeba Shahzad (10:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     246.8,
+     299.2
+    ],
+    "lines": [
+     "Combined Class (985)",
+     "Entrepreneurship #URCG-5124",
+     "BS in Software Engineering Self",
+     "Support 1 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Areeba Shahzad (10:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     301.5,
+     353.2
+    ],
+    "lines": [
+     "Combined Class (985)",
+     "Entrepreneurship #URCG-5124",
+     "BS in Software Engineering Self",
+     "Support 2 ( Fall 2024-2028 )",
+     "Semester#5",
+     "Areeba Shahzad (10:00 - 12:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     355.5,
+     430.5
+    ],
+    "lines": [
+     "Combined Class (966)",
+     "Application of Information &",
+     "Communication Technologies",
+     "#URCG-5123",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Saud Bin Tahir (11:00 - 14:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     432.8,
+     507.0
+    ],
+    "lines": [
+     "Combined Class (966)",
+     "Application of Information &",
+     "Communication Technologies",
+     "#URCG-5123",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Saud Bin Tahir (11:00 - 14:00)"
+    ]
+   }
+  ]
+ },
+ {
+  "page": 15,
+  "kind": "grid",
+  "label": "OKM CR- 90 SSB CR-106 JB-CR-No-3 SSB L-01 Committee Room (Staff Room) JB-CR-No-17 JB-CR-No-19 JB-CR-No-46",
+  "classes": [
+   {
+    "day": "Saturday",
+    "y": [
+     49.5,
+     109.5
+    ],
+    "lines": [
+     "Combined Class (962)",
+     "Islamic Studies #URCG-5105",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Regular 1 ( Fall 2026-",
+     "2030 ) Semester#1",
+     "Sanaullah (14:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     111.8,
+     171.0
+    ],
+    "lines": [
+     "Combined Class (962)",
+     "Islamic Studies #URCG-5105",
+     "BS in Computer Science -",
+     "Specialization in Software",
+     "Engineering Self Support 1 ( Fall",
+     "2026-2030 ) Semester#1",
+     "Sanaullah (14:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     173.2,
+     233.2
+    ],
+    "lines": [
+     "Combined Class (963)",
+     "Islamic Studies #URCG-5105",
+     "BS in Computer Science -",
+     "Specialization in Data Science",
+     "Regular 1 ( Fall 2026-2030 )",
+     "Semester#1",
+     "Rashid Farooq (14:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     235.5,
+     287.2
+    ],
+    "lines": [
+     "Combined Class (965)",
+     "Islamic Studies #URCG-5105",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2026-2030 )",
+     "Semester#2",
+     "Dr. Mamoona Islam (14:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     289.5,
+     334.5
+    ],
+    "lines": [
+     "Combined Class (965)",
+     "Islamic Studies #URCG-5105",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2026-2030 ) Semester#2",
+     "Dr. Mamoona Islam (14:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     336.8,
+     388.5
+    ],
+    "lines": [
+     "Combined Class (962)",
+     "Islamic Studies #URCG-5105",
+     "BS in Software Engineering Self",
+     "Support 1 ( Spring 2025-2029 )",
+     "Semester#4",
+     "Sanaullah (14:00 - 16:00)"
+    ]
+   },
+   {
+    "day": "Saturday",
+    "y": [
+     390.8,
+     435.8
+    ],
+    "lines": [
+     "Combined Class (962)",
+     "Islamic Studies #URCG-5105",
+     "BS in Software Engineering Regular 1",
+     "( Spring 2025-2029 ) Semester#4",
+     "Sanaullah (14:00 - 16:00)"
+    ]
+   }
+  ]
+ }
+]
